@@ -1,6 +1,6 @@
 {
-  "version": "4.0.3",
-  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v4.0.3/FirmyLauncher-Setup-4.0.3.exe",
-  "sha1": "b4ee70ef51eda5eae8618ffbbf54cc4950df3042",
-  "notes": "FirmyLauncher 4.0.3 — обновления ставятся в папку лаунчера."
+  "version": "4.13.0",
+  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v4.13/FirmyLauncher-Setup-4.13.0.exe",
+  "sha1": "7b754c1ae94d91c9f6da60af1e9d6cb99d040ffb",
+  "notes": "FirmyLauncher 4.13 Release — полный редизайн интерфейса: новые кнопки, новое расположение элементов, обновлённая навигация, шапка и карточки."
 }
