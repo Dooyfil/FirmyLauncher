@@ -1,6 +1,6 @@
 {
-  "version": "4.13.0",
-  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v4.13/FirmyLauncher-Setup-4.13.0.exe",
-  "sha1": "7b754c1ae94d91c9f6da60af1e9d6cb99d040ffb",
-  "notes": "FirmyLauncher 4.13 Release — полный редизайн интерфейса: новые кнопки, новое расположение элементов, обновлённая навигация, шапка и карточки."
+  "version": "4.14.0",
+  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v4.14/FirmyLauncher-Setup-4.14.0.exe",
+  "sha1": "8d828b92e5596be0e9ea683307a1a3d7645854ff",
+  "notes": "OBSIDIAN Liquid Glass 4.14: единый чёрно-серый стеклянный стиль, переработаны все вкладки и кнопки, новый сайдбар, командная палитра Ctrl+K, быстрые действия, поиск по версиям, обновлённая галерея, 30+ анимаций."
 }
