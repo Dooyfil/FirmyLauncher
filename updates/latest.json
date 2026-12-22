@@ -1,6 +1,6 @@
 {
-  "version": "5.0.0",
-  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v5.0/FirmyLauncher-Setup-5.0.0.exe",
-  "sha1": "e1feb0af9d6e6f8ec8227934ad405efe6bda784b",
-  "notes": "FirmyLauncher 5.0: редизайн всех вкладок (кроме главной), новая иконка, удаление профилей, режим производительности, JVM-пресеты, экспорт/импорт настроек, новые функции и оптимизация."
+  "version": "6.0.0",
+  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v6.0/FirmyLauncher-Setup-6.0.0.exe",
+  "sha1": "7063c28f89c41a037bcaf021ccf28e8869e6ad05",
+  "notes": "FirmyLauncher 6.0: полностью переработанное меню входа, больше автоматических анимаций и спецэффектов, доработаны вкладки, исправлено отключение анимаций."
 }
