@@ -1,6 +1,6 @@
 {
-  "version": "6.0.0",
-  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v6.0/FirmyLauncher-Setup-6.0.0.exe",
-  "sha1": "7063c28f89c41a037bcaf021ccf28e8869e6ad05",
-  "notes": "FirmyLauncher 6.0: полностью переработанное меню входа, больше автоматических анимаций и спецэффектов, доработаны вкладки, исправлено отключение анимаций."
+  "version": "7.0.0",
+  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v7.0/FirmyLauncher-Setup-7.0.0.exe",
+  "sha1": "505f4d4876e14bdc227db5a996a899124aaf6aed",
+  "notes": "FirmyLauncher 7.0: переработаны меню входа и аккаунтов, исправлены наложения кнопок во вкладках, обновлён вид и расположение кнопок/панелей."
 }
