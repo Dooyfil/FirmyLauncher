@@ -1,6 +1,6 @@
 {
-  "version": "7.0.0",
-  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v7.0/FirmyLauncher-Setup-7.0.0.exe",
-  "sha1": "18b0cfadf5625067905d92e91fcf040f720c907f",
-  "notes": "FirmyLauncher 7.0: переработаны меню входа и аккаунтов, исправлены наложения кнопок во вкладках, обновлён вид и расположение кнопок/панелей."
+  "version": "7.1.0",
+  "url": "https://github.com/Dooyfil/FirmyLauncher/releases/download/v7.1/FirmyLauncher-Setup-7.1.0.exe",
+  "sha1": "fbf2bc82b9a1a2235971cc79000206b58d7c9323",
+  "notes": "FirmyLauncher 7.1: исправлено автообновление в другую папку, обновление проходит без лишних окон, стандартный установщик Windows, обновлены строки версии."
 }
